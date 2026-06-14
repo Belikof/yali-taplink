@@ -1,0 +1,9 @@
+{
+  "name": "yali-taplink",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 -m http.server 8080 --directory public",
+    "start": "python3 -m http.server 8080 --directory public"
+  }
+}

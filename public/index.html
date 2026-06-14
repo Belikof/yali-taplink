@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1f1f1f" />
+    <meta
+      name="description"
+      content="YALI — доходный апарт-отель в Ялте. 117 апартаментов под ключ."
+    />
+    <title>YALI — апарт-отель в Ялте</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero" id="hero"></section>
+
+      <section class="section section--panel">
+        <div class="container">
+          <div class="facts" id="facts"></div>
+        </div>
+      </section>
+
+      <section class="section section--light">
+        <div class="container">
+          <h2 class="section-title" id="aboutTitle"></h2>
+          <p class="lead" id="aboutText"></p>
+          <div class="feature-grid" id="aboutFeatures"></div>
+        </div>
+      </section>
+
+      <section class="highlights" id="highlights"></section>
+
+      <section class="section section--light">
+        <div class="container">
+          <h2 class="section-title">Доступные лоты</h2>
+          <p class="section-note">4 инвестиционных предложения с планировками</p>
+          <div class="investments" id="investments"></div>
+          <button type="button" class="btn btn--outline" id="openPlansBtn">
+            Скачать полный прайс
+          </button>
+        </div>
+      </section>
+
+      <section class="section section--dark">
+        <div class="container">
+          <h2 class="section-title section-title--light">Инфраструктура</h2>
+          <div class="infra-grid" id="infrastructure"></div>
+        </div>
+      </section>
+
+      <section class="section section--panel">
+        <div class="container">
+          <h2 class="section-title" id="locationTitle"></h2>
+          <p class="location-address" id="locationAddress"></p>
+          <div class="location-grid" id="locationGrid"></div>
+          <button type="button" class="btn btn--dark" id="mapBtn">Открыть на карте</button>
+        </div>
+      </section>
+
+      <section class="section section--light">
+        <div class="container">
+          <h2 class="section-title" id="paymentTitle"></h2>
+          <div class="payment-grid" id="paymentList"></div>
+        </div>
+      </section>
+
+      <section class="section section--materials">
+        <div class="container">
+          <h2 class="section-title" id="materialsTitle"></h2>
+          <p class="section-note">Презентация, документы, расчёты</p>
+          <div class="links" id="buttons"></div>
+        </div>
+      </section>
+
+      <section class="section section--contact">
+        <div class="container">
+          <h2 class="section-title section-title--light">Связаться</h2>
+          <a class="btn btn--gold" id="ctaBtn" href="#" target="_blank" rel="noopener noreferrer">
+            Оставить заявку
+          </a>
+          <a class="btn btn--gold btn--ghost" id="telegramBtn" href="#" target="_blank" rel="noopener noreferrer">
+            Telegram
+          </a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p id="footerAddress"></p>
+      </footer>
+    </main>
+
+    <div class="sheet" id="sheet" hidden>
+      <div class="sheet__backdrop" id="sheetBackdrop"></div>
+      <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+        <div class="sheet__header">
+          <h2 id="sheetTitle"></h2>
+          <button type="button" class="sheet__close" id="sheetClose" aria-label="Закрыть">×</button>
+        </div>
+        <div class="sheet__list" id="sheetList"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+    <script src="./config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
